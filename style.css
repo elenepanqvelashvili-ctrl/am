@@ -1,0 +1,171 @@
+body {
+
+    margin: 0;
+
+    background: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.menu {
+
+    width: 420px;
+
+    min-height: 100vh;
+
+    background: white;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+}
+
+
+
+
+.top {
+
+    background: #131A22;
+
+    color: white;
+
+    font-size: 24px;
+
+    padding: 28px 25px;
+
+}
+
+
+
+
+
+h3 {
+
+    font-size: 22px;
+
+    margin: 25px 0 15px 25px;
+
+    color: #111;
+
+}
+
+
+
+
+
+.item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+
+    padding: 16px 30px;
+
+
+    font-size: 18px;
+
+    color: #111;
+
+
+    cursor: pointer;
+
+
+}
+
+
+
+
+
+.item:hover {
+
+
+    background: #eeeeee;
+
+
+}
+
+
+
+
+
+.item span {
+
+
+    font-size: 32px;
+
+
+    color: #555;
+
+
+}
+
+
+
+
+
+hr {
+
+
+    border: none;
+
+
+    border-top: 1px solid #ddd;
+
+
+    margin: 15px 0;
+
+
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+
+        background: white;
+
+    }
+
+    .menu {
+
+        width: 100%;
+
+        min-height: 100vh;
+
+        box-shadow: none;
+
+    }
+
+    .top {
+
+        font-size: 20px;
+
+        padding: 22px 18px;
+
+    }
+
+    h3 {
+
+        font-size: 18px;
+
+        margin-left: 18px;
+
+    }
+
+    .item {
+
+        padding: 15px 20px;
+
+        font-size: 16px;
+
+    }
+
+    .item span {
+
+        font-size: 26px;
+    }
+}
